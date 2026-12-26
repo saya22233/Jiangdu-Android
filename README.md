@@ -2,26 +2,34 @@
 
 如果你平时用 **Steam 账号** 玩《三国杀十周年 / 一将成名》，江渡可以让你在安卓手机上用同一个账号进入网页版。打开 App，在 Steam 官方页面完成授权，就能横屏加载游戏。游戏内容由游卡网站在线提供。
 
-**[反馈 Bug](https://github.com/saya22233/Jiangdu-Android/issues/new?template=bug_report.yml)**　·　[查看已有问题](https://github.com/saya22233/Jiangdu-Android/issues)　·　[源码与构建](#源码与构建)　·　[许可与署名](NOTICE.md)
+**[反馈 Bug](https://github.com/saya22233/Jiangdu-Android/issues/new?template=bug_report.yml)**　·　[查看已有问题](https://github.com/saya22233/Jiangdu-Android/issues)　·　[致谢与项目来源](#致谢与项目来源)　·　[源码与构建](#源码与构建)　·　[许可与署名](NOTICE.md)
 
 > **v1.2.0 测试版**　当前仓库提供安卓源码和离线测试，暂未发布 APK。实际登录所需的渠道签名参数未随源码分发。普通玩家无需提供账号信息或登录凭据。
+
+## 手机横屏效果
+
+[![《三国杀十周年》游戏大厅在安卓手机上的横屏截图](docs/game-lobby.png)](docs/game-lobby.png)
+
+*玩家提供的游戏大厅原图，点击可查看大图。游戏画面由游卡网页加载。*
+
+## 登录与账号管理
+
+<p align="center">
+  <img src="docs/home.png" width="300" alt="江渡登录首页">
+  <img src="docs/accounts.png" width="300" alt="账号管理界面，使用示例账号">
+</p>
 
 - **多账号快捷登录**　给不同账号添加备注，切换时分别保留网页登录状态。会话失效后，仍需通过 Steam 验证。
 - **弱网重连**　网络恢复后，先等待游戏自行恢复，必要时再尝试重新登录。能否回到原牌局取决于服务器和剩余重连时间。
 - **横屏显示**　在游戏中按返回键，可在 16∶9 和铺满屏幕之间切换。
 
-适用于 Android 8.0 及以上设备，仅支持 Steam 渠道。江渡是非官方工具，与游卡、Valve 和上游项目均无隶属关系。当前版本已通过本地模拟测试，尚未在实体手机上验证真实 Steam 登录和对局重连。
+适用于 Android 8.0 及以上设备，仅支持 Steam 渠道。江渡是非官方工具，与游卡、Valve 和上游项目均无隶属关系。详见[测试范围](#隐私权限与验证范围)。
 
 ## 致谢与项目来源
 
 感谢 [@Clarrycy（暗鹊）](https://github.com/Clarrycy) 编写并公开 [《锦囊妙计》中的《统一登录器》](https://github.com/Clarrycy/jinnangmiaoji/blob/83e905b11f1752015c3e15a42157ebc9d8bbad91/jinnangdai/payload/unified-login.user.js)，也感谢 [@softbad123](https://github.com/softbad123) 在原作基础上整理、扩展和维护 [《三国杀一将成名 · 多渠道网页登录器》](https://github.com/softbad123/sanguosha-channel-login)。
 
 江渡的 Steam 授权和进入游戏的流程改编自 **softbad123 的 [v1.5.0](https://github.com/softbad123/sanguosha-channel-login/tree/v1.5.0)**。安卓端另行实现了手机界面、账号隔离和断线恢复。详见 [原始文件、许可证与改动说明](NOTICE.md)。
-
-<p align="center">
-  <img src="docs/home.png" width="300" alt="江渡首页">
-  <img src="docs/accounts.png" width="300" alt="账号管理界面，使用示例账号">
-</p>
 
 ## 反馈 Bug
 
@@ -53,7 +61,7 @@
 - 仅声明 INTERNET 和 ACCESS_NETWORK_STATE，用于加载网站和监听系统网络变化。游戏页仅观察连接的建立与关闭事件，不读取对局通信内容。游戏资源、网络协议及牌局状态由网站管理。
 - 每个账号使用独立的网页 Cookie 和网站存储，网站可能保留登录状态。应用不另存密码、验证码或 Steam 授权令牌。应用本机记录备注、独立配置 ID、上次选择、显示比例以及用于核对返回账号的加盐摘要。网页会话有效时，能解锁手机的人可能直接进入账号，共用设备请及时清除。
 - 诊断信息需手动点「复制诊断」，不会自动上传。请勿分享登录地址、验证码或二维码。
-- 已在 Robolectric Android 15 测试环境中用模拟的 WebView 和网络事件验证界面、账号选择、身份校验与重连逻辑，并运行 Node 和 Java 逻辑测试。尚未在实体手机或完整模拟器验证真实 Steam 登录、多账号会话持久化及断线回到原牌局。预览中的账号均为示例。
+- 已在 Robolectric Android 15 测试环境中用模拟的 WebView 和网络事件验证界面、账号选择、身份校验与重连逻辑，并运行 Node 和 Java 逻辑测试。游戏大厅截图由玩家提供，登录页与账号管理预览使用示例账号。项目尚未完成真实 Steam 授权、多账号会话持久化及断线后返回原牌局的端到端测试。
 - 横屏时按返回键可切换 16∶9 与铺满屏幕。不支持其他渠道，未适配语音、文件上传及支付。
 
 ## 源码与构建
