@@ -1,0 +1,45 @@
+name: 反馈 Bug
+description: 报告江渡的 Steam 登录、账号切换、断线重连或其他问题。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你帮忙改进江渡！请先查看[已有反馈](https://github.com/saya22233/Jiangdu-Android/issues)，相同问题可以直接补充到原帖。
+
+        **这里的内容会公开。** 请勿发送密码、验证码、二维码、Cookie、授权令牌或完整登录链接。上传截图前，请遮住账号、昵称、邮箱等个人信息和所有登录凭据。
+  - type: input
+    id: version
+    attributes:
+      label: 江渡版本
+      placeholder: 例如 1.2.0
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: 手机型号和 Android 版本
+      placeholder: 例如 小米 14，Android 15
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎样重现这个问题？
+      description: 请按顺序描述你做了什么。遇到断线时，也请说明当时的网络变化。
+      placeholder: |
+        1. 用 Steam 登录并进入游戏大厅
+        2. 关闭 Wi-Fi，切换到移动网络
+        3. 点击「重新连接」
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 你期待看到什么？实际发生了什么？
+      description: 如果有报错，请写下提示文字，也可以附上打码后的截图。
+      placeholder: |
+        我希望能回到游戏大厅。
+        实际上，页面一直显示加载中，等了约一分钟也没有变化。
+    validations:
+      required: true

@@ -1,0 +1,15 @@
+江渡 · Android 适配版 1.2.0
+独立第三方工具，与游卡、Valve 或以下项目的作者均无隶属关系。
+
+第一作者 @Clarrycy（暗鹊）。锦囊妙计《统一登录器》
+https://github.com/Clarrycy/jinnangmiaoji/blob/main/jinnangdai/payload/unified-login.user.js
+原作适用 Apache License 2.0。
+
+维护与扩展 @softbad123，三国杀一将成名 · 多渠道网页登录器 v1.5.0
+https://github.com/softbad123/sanguosha-channel-login
+https://github.com/softbad123/sanguosha-channel-login/blob/main/_direct_engine.js
+Copyright (c) 2026 softbad123，新增部分适用 MIT。
+本版修改了登录方式、授权返回处理、游戏页面交接与用户界面，只保留 Steam 网页授权流程。移除原账号库、其他渠道、诊断采集和自动更新。安卓端使用独立 WebView 配置管理账号，增加网络变化监听和断线恢复。相关实现见 SteamFlow.java、MainActivity.java、AccountBook.java 和 handoff.js。
+
+AndroidX WebKit 1.10.0 © The Android Open Source Project，Apache License 2.0。
+许可全文见 LICENSE-Apache-2.0.txt 和 LICENSE-MIT.txt。
