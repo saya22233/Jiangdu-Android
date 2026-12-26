@@ -12,11 +12,13 @@
 
 上游维护者新增部分适用 [MIT License](app/src/main/assets/LICENSE-MIT.txt)。Copyright (c) 2026 softbad123。
 
+仓库随附 [上游 v1.5.0 的第三方代码声明原文](docs/upstream/THIRD_PARTY_NOTICES.md) 和 [Apache 2.0 许可证副本](docs/upstream/LICENSES/Apache-2.0.txt)。声明覆盖上游的多个渠道，江渡只使用其中的 Steam 登录流程。
+
 ## Android 端的改动
 
 本仓库由 [@saya22233](https://github.com/saya22233) 发布。只保留 Steam 渠道，使用安卓原生界面、系统 WebView 和 HTTPS 请求处理授权与登录。网页交接脚本针对安卓消息接口、分阶段加载和异常返回做了修改。安卓端另行实现账号隔离、网络状态监听、断线重试和横屏显示。
 
-公开源码将登录请求的渠道签名参数改为构建时提供，未附带该参数。仓库中的示例配置只用于离线测试。
+v1.2.0 安装包沿用上游登录器的渠道签名参数。公开源码将此参数改为构建时提供，示例配置只用于离线测试。
 
 | 本仓库文件 | 作用 |
 | --- | --- |

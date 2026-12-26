@@ -19,6 +19,7 @@ local.properties
 .env
 .env.*
 *.apk
+!/downloads/Jiangdu-1.2.0.apk
 ChannelConfig.java
 *.idsig
 *.zip

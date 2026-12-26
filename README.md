@@ -2,9 +2,13 @@
 
 如果你平时用 **Steam 账号** 玩《三国杀十周年 / 一将成名》，江渡可以让你在安卓手机上用同一个账号进入网页版。打开 App，在 Steam 官方页面完成授权，就能横屏加载游戏。游戏内容由游卡网站在线提供。
 
-**[反馈 Bug](https://github.com/saya22233/Jiangdu-Android/issues/new?template=bug_report.yml)**　·　[查看已有问题](https://github.com/saya22233/Jiangdu-Android/issues)　·　[致谢与项目来源](#致谢与项目来源)　·　[源码与构建](#源码与构建)　·　[许可与署名](NOTICE.md)
+## [下载江渡 v1.2.0 安卓安装包（APK）](https://github.com/saya22233/Jiangdu-Android/raw/refs/heads/main/downloads/Jiangdu-1.2.0.apk)
 
-> **v1.2.0 测试版**　当前仓库提供安卓源码和离线测试，暂未发布 APK。实际登录所需的渠道签名参数未随源码分发。普通玩家无需提供账号信息或登录凭据。
+Android 8.0 及以上 · 约 105 KB · Steam 渠道测试版 · [SHA-256 校验值](downloads/Jiangdu-1.2.0.apk.sha256)
+
+手机上点击上方链接下载 `Jiangdu-1.2.0.apk`，下载完成后打开文件安装。游戏资源会在登录后联网加载。
+
+**[反馈 Bug](https://github.com/saya22233/Jiangdu-Android/issues/new?template=bug_report.yml)**　·　[查看已有问题](https://github.com/saya22233/Jiangdu-Android/issues)　·　[致谢与项目来源](#致谢与项目来源)　·　[源码与构建](#源码与构建)　·　[许可与署名](NOTICE.md)
 
 ## 手机横屏效果
 
@@ -41,7 +45,7 @@
 
 ## 安装及账号管理
 
-1. 如果你已有测试包，请在 Android 8.0 及以上设备安装。可覆盖使用同一签名的旧版本。旧版的网页数据沿用「默认账号」，不用先清除数据。
+1. [下载并安装 v1.2.0](https://github.com/saya22233/Jiangdu-Android/raw/refs/heads/main/downloads/Jiangdu-1.2.0.apk)。可覆盖使用同一签名的旧版本。旧版的网页数据沿用「默认账号」，不用先清除数据。
 2. 首页点击「使用 Steam 登录」。在 Steam 官方页面授权，如需确认令牌，切换到 Steam 应用完成确认后返回。游卡返回有效登录结果后，应用会把这个游戏账号与当前备注关联。
 3. 使用另一账号时点「添加账号」，只写方便辨认的本地备注，然后用对应的 Steam 账号登录。不要在备注里填写密码、验证码等敏感内容。
 4. 在「切换账号」中点「快捷登录」即可使用对应网页会话发起新的官方授权。点「选用」只切换首页默认选项。Steam 仍可能要求输入密码或进行令牌确认。退出游戏回首页不会主动退出该网页会话。
@@ -78,7 +82,7 @@
 
 Windows 使用 PowerShell 7、JDK 17、Android SDK Platform 35 和 Build Tools 35.0.0。设置 `JAVA_HOME` 与 `ANDROID_HOME` 后，在解压后的源码根目录运行以下命令。构建脚本从 Google Maven 下载并核验 AndroidX WebKit 1.10.0。可用 `-WebKit` 指定本地 AAR。
 
-以下命令只构建**离线测试包**，示例参数不能用于真实登录。构建时，脚本从环境变量读取渠道参数，生成到本机的 `build` 目录中。该值会被编译进 APK，不能用于存放秘密。仅在获得授权且该参数允许随客户端分发时，才可用于实际登录。切勿将 Steam 密码、验证码、令牌或服务端密钥填入这里。
+首页提供的 APK 已包含上游登录器使用的渠道参数，玩家无需自行配置。公开源码通过环境变量读取该参数，以下命令只构建**离线测试包**，示例参数不能用于真实登录。参数会编译进 APK，任何人都可以从安装包中读取。切勿将 Steam 密码、验证码、令牌或服务端密钥填入这里。
 
 ```powershell
 $env:JIANGDU_CHANNEL_PARAMETER = 'offline-test'
