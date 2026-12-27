@@ -10,6 +10,10 @@ Android 8.0 及以上 · 约 105 KB · Steam 渠道测试版 · [SHA-256 校验�
 
 **[反馈 Bug](https://github.com/saya22233/Jiangdu-Android/issues/new?template=bug_report.yml)**　·　[查看已有问题](https://github.com/saya22233/Jiangdu-Android/issues)　·　[致谢与项目来源](#致谢与项目来源)　·　[源码与构建](#源码与构建)　·　[许可与署名](NOTICE.md)
 
+## [下载江渡 1.3.0-test.1 测试版（APK）](https://github.com/saya22233/Jiangdu-Android/raw/refs/heads/main/downloads/Jiangdu-1.3.0-test.1.apk)
+
+独立测试包名与签名，可与旧版共存，不继承旧版登录状态。真实登录兼容性及性能改善尚待充分验证；本仓库源码尚未同步此测试版。
+
 ## 手机横屏效果
 
 [![《三国杀十周年》游戏大厅在安卓手机上的横屏截图](docs/game-lobby.png)](docs/game-lobby.png)
